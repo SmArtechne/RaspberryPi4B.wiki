@@ -13,11 +13,11 @@
 
 ### 0.2 Hardware default settings
 
-| program   | version  | Description                         |
-| --------- | -------- | ----------------------------------- |
-| Debian OS | Bookworm | Raspberry Pi OS, based on Debian OS |
-| python    | 3.11.2   | Python                              |
-| opencv    | 4.8.1    | OpenCV                              |
+| program   | version  | Description                               |
+| --------- | -------- | ----------------------------------------- |
+| Debian OS | Bookworm | Raspberry Pi 64bit-OS, based on Debian OS |
+| python    | 3.11.2   | Python                                    |
+| opencv    | 4.8.1    | OpenCV                                    |
 
 We used Raspberry Pi OS for out Raspberry 4B computer's OS, which basically features the picam module 3
 
