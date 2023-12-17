@@ -1,5 +1,3 @@
-# RaspberryPi4B
-
 ## 0. Default settings
 
 ### 0.1 Hardware specification
