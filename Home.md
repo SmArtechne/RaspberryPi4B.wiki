@@ -1,7 +1,5 @@
 # RaspberryPi4B
 
-[repository](https://github.com/SmArtechne/RaspberryPi4B/)
-
 ## 0. Default settings
 
 ### 0.1 Hardware specification
@@ -48,3 +46,6 @@ We used Raspberry Pi OS for out Raspberry 4B computer's OS, which basically feat
 ### 1.2 run_script.sh
 
 [run_script.sh](https://github.com/SmArtechne/RaspberryPi4B/blob/main/run_script.sh)
+
+
+[repository](https://github.com/SmArtechne/RaspberryPi4B/)
