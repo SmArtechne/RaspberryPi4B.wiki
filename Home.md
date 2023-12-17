@@ -13,8 +13,6 @@
 
 ### 0.2 Hardware default settings
 
-[modules](https://github.com/SmArtechne/RaspberryPi4B/blob/main/requirements.txt)
-
 | program   | version  | Description                         |
 | --------- | -------- | ----------------------------------- |
 | Debian OS | Bookworm | Raspberry Pi OS, based on Debian OS |
@@ -28,6 +26,7 @@ We used Raspberry Pi OS for out Raspberry 4B computer's OS, which basically feat
 ### 1.1 main.py
 
 [main.py](https://github.com/SmArtechne/RaspberryPi4B/blob/main/main.py)
+[modules](https://github.com/SmArtechne/RaspberryPi4B/blob/main/requirements.txt)
 
 | module_name  | description                                                      |
 | ------------ | ---------------------------------------------------------------- |
@@ -43,9 +42,37 @@ We used Raspberry Pi OS for out Raspberry 4B computer's OS, which basically feat
 | boto3        | AWS SDK for Python (Boto3) - Amazon S3 operations                |
 | PIL (Image)  | Python Imaging Library for image processing                      |
 
+`main.py` file has 2 main functions
+
+1. s3_connection()
+
+Used to connect to Amazon S3, and send files to it.
+
+2. modify_img()
+
+Used to modify an image(resize into lower resolution, rotate, and add black-background to make it as 1:1 image).
+
+3. others (not defined as function)
+
+The other codes are used to capture image, add mosaic and save, read sensor data and save as json, etc., to make files and send it to s3 and delete in local for space efficiency.
+
 ### 1.2 run_script.sh
 
 [run_script.sh](https://github.com/SmArtechne/RaspberryPi4B/blob/main/run_script.sh)
 
+created bash shell script file with named `run_script.sh` and change permissions with the follwing bash command.
 
-[repository](https://github.com/SmArtechne/RaspberryPi4B/)
+```bash
+sudo chmod +x run_script.sh
+```
+
+and modified system file to auto-start when boot.
+
+```bash
+# modify autostart file
+sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+# add following command on the end of the file
+bash ~/workspace/run_script.sh
+```
+
+The python program works within 1 minutes delay, including booting time and preparing time.
